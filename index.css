@@ -867,6 +867,10 @@ header.scrolled {
   transform: scale(1);
 }
 
+.product-img.canga-photo {
+  object-fit: contain;
+}
+
 .carousel-nav {
   position: absolute;
   top: 50%;
